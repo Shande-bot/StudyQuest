@@ -1,5 +1,6 @@
 package model;
-public abstract class Account {
+
+public class Account {
     private Long id;
     private String nickname;
     private String password;
